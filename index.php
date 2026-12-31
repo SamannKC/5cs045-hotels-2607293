@@ -51,12 +51,15 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
 		<form method="post">
 			<label for="name">Hotel Name</label>
 			<input type="text" name="name" id="name">
+			<br>
 
 			<label for="price">Price</label>
 			<input type="number" name="price" id="price">
+			<br>
 
 			<label for="city_id">City ID</label>
 			<input type="number" name="city_id" id="city_id">
+			<br>
 
 			<button onclick="submit">Submit</button>
 		</form>
